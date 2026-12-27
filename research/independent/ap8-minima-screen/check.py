@@ -89,6 +89,8 @@ def main() -> None:
         )
     }
     assert 24 in triple and 24 not in allowed
+    assert all((k * 96) % 256 in triple for k in (1, 2, 3))
+    assert 96 not in allowed
     assert {63, 127, 191, 255} <= survivors
     survivors7 = affine_survivors(7)
     assert all((63 + j * 96) % 128 in survivors7 for j in range(8))
