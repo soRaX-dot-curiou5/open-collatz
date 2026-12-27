@@ -22,7 +22,7 @@ For `d=h mod 256`, the eight terms can all have residues in `S` only if some `râ
 
 For the screen converse, let `h>0` be divisible by 192 and take `x=63+768q`, `qâ‰¥0`. Every term is divisible by 3, and its residue modulo 256 is among `63,127,191,255`, all in `S`. A positive multiple of 3 has no odd immediate predecessor under `T`; its only positive immediate predecessor is its double. Induction gives the same for all ancestors, so none is smaller. Hence every term passes both parts of the screen.
 
-The eight-term restriction is stronger than applying the three-term classification of #170: `h=96` passes its three-term residue screen but fails the eight-term screen. At depth seven, the eight terms with `x=63,h=96` all pass the same forward-and-ancestor screen; at depth eight `T^8(351)=334<351`. Thus depth eight is sharp for excluding this particular gap by this screen.
+The eight-term restriction is stronger than applying the three-term classification of #170 to every triple inside the eight terms. For `h=96`, all possible three-term gaps `h,2h,3h` have allowed residues `96,192,32` modulo 256; nevertheless the eight-term screen excludes `h=96`. At depth seven, the eight terms with `x=63,h=96` all pass the same forward-and-ancestor screen; at depth eight `T^8(351)=334<351`. Thus depth eight is sharp for excluding this particular gap by this screen.
 
 ## Reproduce and audit
 
